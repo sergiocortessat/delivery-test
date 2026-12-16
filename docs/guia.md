@@ -36,3 +36,7 @@ procesos en marcha, abre el navegador en el puerto del frontend.
 ## Hooks
 
 Tras cada commit un hook reindexa el documento con el término turmalina.
+
+## Merge
+
+Este párrafo llega por un pull y contiene el término cinabrio.
