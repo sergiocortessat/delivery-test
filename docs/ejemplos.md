@@ -29,3 +29,5 @@ Con `PORT=5001` la API escucha en el 5001 y el frontend hay que apuntarlo con
 Con `LOG_LEVEL=debug`, cada petición rechazada por la validación deja una línea
 en el registro del backend con el campo que falló y el motivo. Con `info`, solo
 se registran los errores del servidor.
+
+Commit con el RAG sin proyecto.
