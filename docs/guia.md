@@ -40,3 +40,5 @@ Tras cada commit un hook reindexa el documento con el término turmalina.
 ## Merge
 
 Este párrafo llega por un pull y contiene el término cinabrio.
+
+Nota con Qdrant apagado.
