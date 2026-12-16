@@ -42,3 +42,7 @@ Tras cada commit un hook reindexa el documento con el término turmalina.
 Este párrafo llega por un pull y contiene el término cinabrio.
 
 Nota con Qdrant apagado.
+
+## Verificación
+
+Párrafo para comprobar una línea de log por ejecución, término wolframio.
