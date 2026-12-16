@@ -32,3 +32,7 @@ defecto. Ninguna variable es obligatoria: todas tienen su valor por defecto.
 Arranca primero el backend y después el frontend. El backend sirve la API en
 `/api` y el frontend la consume desde `NEXT_PUBLIC_API_URL`. Con los dos
 procesos en marcha, abre el navegador en el puerto del frontend.
+
+## Hooks
+
+Tras cada commit un hook reindexa el documento con el término turmalina.
