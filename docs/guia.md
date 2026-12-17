@@ -48,3 +48,5 @@ Nota con Qdrant apagado.
 Párrafo para comprobar una línea de log por ejecución, término wolframio.
 
 Nota de prueba de sincronización (paso 5, cambio).
+
+Nota de prueba de sincronización (paso 7, con el servidor caído).
