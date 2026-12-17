@@ -1,0 +1,14 @@
+
+# APM dependencies
+apm_modules/
+docs/ignorada.md
+frontend/node_modules/
+
+.env
+
+.DS_Store
+.opencode
+.agents
+.claude
+.cursor
+opencode.json
