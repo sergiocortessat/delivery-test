@@ -54,3 +54,4 @@ Nota de prueba de sincronización (paso 7, con el servidor caído).
 Regresión rápida tras el volumen nuevo (18 dic).
 
 Marca de prueba post-merge: ZEBRA-2026-12-18.
+nota 1797598977
