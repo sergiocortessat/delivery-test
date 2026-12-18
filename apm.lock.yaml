@@ -6,9 +6,8 @@ dependencies:
 - repo_url: venturars/delivery-workflow
   name: delivery-workflow
   host: github.com
-  resolved_commit: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
-  resolved_ref: v4.7.0
-  version: 4.6.0
+  resolved_commit: ab7bf281951e51d467f38a052dcbbaae358c488d
+  version: 4.7.0
   package_type: apm_package
   deployed_files:
   - .agents/skills/assign-author
@@ -574,8 +573,8 @@ dependencies:
     .agents/skills/say-it-straight/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
     .agents/skills/say-it-straight/SKILL.md: sha256:635ec726e2307491943b3c84c778f564c24937f1e6218de5537f455af2496f43
     .agents/skills/setup-anythingllm/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-    .agents/skills/setup-anythingllm/SKILL.md: sha256:d216f9e9b6b492a0a8e63283541e71751df338802f981947a81324119616f93f
-    .agents/skills/setup-anythingllm/scripts/setup-anythingllm.mjs: sha256:4a909444712dee6fa6614653cff68a54f9afce42dcff25dc969e89d126511605
+    .agents/skills/setup-anythingllm/SKILL.md: sha256:adadf2ae1a5939fe0a60f3ef81a8f3bc683e897b483de25cdc52139058df9600
+    .agents/skills/setup-anythingllm/scripts/setup-anythingllm.mjs: sha256:4c9132be266ddfc87f33fa9ebb7b8fa60f1f506fd854e13223ad4ded975ae8f1
     .agents/skills/setup-auto-configure-models/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
     .agents/skills/setup-auto-configure-models/SKILL.md: sha256:e923ffbe29c0caaa6ee4abb43c15e25e527cbe9deb5a0cc9353f78f332623130
     .agents/skills/setup-auto-configure-models/scripts/setup-auto-configure-models.mjs: sha256:9e4d60573c68fb74fd496a1ddb66e25cc4d91a49e85e3d25ebc607311334f038
@@ -699,7 +698,7 @@ dependencies:
     .opencode/agents/pr-reviewer.md: sha256:e6d685d833990303b7ed56240ceebacdac241803ff955c387ad7f1087ab391a1
     .opencode/agents/pr-second-reviewer.md: sha256:ab8dcb26710b595d827c2e036b20e727ca616154477625b4b0bc5008020c40d9
     .opencode/agents/repo-reader.md: sha256:62c2e4d495ae65c41f5dc657565cf003f672f39ae84e8f76171eb35f796e5b43
-  content_hash: sha256:c8d8abdc173c694f9cc2c72ea50be079f035d57f6c55c8153b0bc14228be8cd5
+  content_hash: sha256:c18a92954ed16a77994c8672c2a1b163202dcf94c7c0425ff14b69eb1173903c
   package_targets:
   - claude
   - codex
@@ -838,8 +837,8 @@ dependencies:
 - repo_url: venturars/delivery-workflow
   name: delivery-workflow-opencode-commands
   host: github.com
-  resolved_commit: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
-  resolved_ref: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
+  resolved_commit: ab7bf281951e51d467f38a052dcbbaae358c488d
+  resolved_ref: ab7bf281951e51d467f38a052dcbbaae358c488d
   version: 0.0.0
   virtual_path: opencode-commands
   is_virtual: true
@@ -937,11 +936,15 @@ dependencies:
   content_hash: sha256:e126ff59e27fb3dc646473890afe9313fa23286fed622747f09f2edc971b6683
   package_targets:
   - opencode
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 - repo_url: venturars/delivery-workflow
   name: delivery-workflow-rules-guard-claude
   host: github.com
-  resolved_commit: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
-  resolved_ref: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
+  resolved_commit: ab7bf281951e51d467f38a052dcbbaae358c488d
+  resolved_ref: ab7bf281951e51d467f38a052dcbbaae358c488d
   version: 0.0.0
   virtual_path: rules-guard-claude
   is_virtual: true
@@ -951,11 +954,15 @@ dependencies:
   content_hash: sha256:6ae8704c86d2e9bdbb18a64d45e14df949c1465f8e66a7f6a7f439b6a8eada0f
   package_targets:
   - claude
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 - repo_url: venturars/delivery-workflow
   name: delivery-workflow-rules-guard-codex
   host: github.com
-  resolved_commit: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
-  resolved_ref: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
+  resolved_commit: ab7bf281951e51d467f38a052dcbbaae358c488d
+  resolved_ref: ab7bf281951e51d467f38a052dcbbaae358c488d
   version: 0.0.0
   virtual_path: rules-guard-codex
   is_virtual: true
@@ -965,11 +972,15 @@ dependencies:
   content_hash: sha256:1d5b46a7c58a36375caa0038be38d0aab2eac394a02b30c0bd2965be70362bda
   package_targets:
   - codex
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 - repo_url: venturars/delivery-workflow
   name: delivery-workflow-rules-guard-cursor
   host: github.com
-  resolved_commit: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
-  resolved_ref: 0805a752c1c2631f76e15a4e18f1d321c539ca9d
+  resolved_commit: ab7bf281951e51d467f38a052dcbbaae358c488d
+  resolved_ref: ab7bf281951e51d467f38a052dcbbaae358c488d
   version: 0.0.0
   virtual_path: rules-guard-cursor
   is_virtual: true
@@ -979,6 +990,10 @@ dependencies:
   content_hash: sha256:be3bd3eb3b6768f2632406319766e2b7db2f9a66ba1d892917231ce60d21db97
   package_targets:
   - cursor
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 deployments:
 - kind: uri
   target: mcp
@@ -3058,7 +3073,7 @@ deployments:
   owners:
   - venturars/delivery-workflow
   active_owner: venturars/delivery-workflow
-  content_hash: sha256:d216f9e9b6b492a0a8e63283541e71751df338802f981947a81324119616f93f
+  content_hash: sha256:adadf2ae1a5939fe0a60f3ef81a8f3bc683e897b483de25cdc52139058df9600
 - kind: project-relative
   target: opencode
   value: .agents/skills/setup-anythingllm/scripts/setup-anythingllm.mjs
@@ -3067,7 +3082,7 @@ deployments:
   owners:
   - venturars/delivery-workflow
   active_owner: venturars/delivery-workflow
-  content_hash: sha256:4a909444712dee6fa6614653cff68a54f9afce42dcff25dc969e89d126511605
+  content_hash: sha256:4c9132be266ddfc87f33fa9ebb7b8fa60f1f506fd854e13223ad4ded975ae8f1
 - kind: project-relative
   target: opencode
   value: .agents/skills/setup-auto-configure-models
