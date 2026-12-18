@@ -50,3 +50,5 @@ Párrafo para comprobar una línea de log por ejecución, término wolframio.
 Nota de prueba de sincronización (paso 5, cambio).
 
 Nota de prueba de sincronización (paso 7, con el servidor caído).
+
+Regresión rápida tras el volumen nuevo (18 dic).
